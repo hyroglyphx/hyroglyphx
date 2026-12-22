@@ -1,16 +1,20 @@
-## Hi there 👋
+# Mike Tate
 
-<!--
-**hyroglyphx/hyroglyphx** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+Independent researcher and mathematician exploring modular arithmetic, power sums, Diophantine equations, and historical mathematical traditions.
 
-Here are some ideas to get you started:
+## Websites
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+- [MikeTateMath.org](https://miketatemath.org) — mathematical exposition, research notes, historical scholarship, and educational resources.
+- [ModularMath.org](https://modularmath.org) — interactive modular arithmetic, number theory, and mathematical visualization.
+
+## Research archive
+
+- [Codex](https://github.com/hyroglyphx/Codex) — mathematical research records on modular arithmetic, number theory, and harmonic history.
+
+## Books
+
+Books are available through the [Mike Tate author page on Amazon](https://www.amazon.com/stores/Mike-Tate/author/B0F6Y7F7F2), including work connected with:
+
+- Hero
+- Olympiodorus
+- Phoenix
